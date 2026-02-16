@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Human Problem Space</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div id="cursor">🧠</div>
+    <div id="cursor-glow"></div>
+
+    <!-- Particle Canvas -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- Animated Background Gradients -->
+    <div class="bg-gradient bg-gradient-1"></div>
+    <div class="bg-gradient bg-gradient-2"></div>
+    <div class="bg-gradient bg-gradient-3"></div>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">P∞V</div>
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <ul class="nav-menu" id="nav-menu">
+            <li class="dropdown">
+                PROBLEMS
+                <ul class="dropdown-menu">
+                    <li data-panel="phone">Phone Addiction</li>
+                    <li data-panel="health">Physical & Mental Imbalance</li>
+                    <li data-panel="career">Career Direction Confusion</li>
+                    <li data-panel="emotional">Emotional Over-Attachment</li>
+                </ul>
+            </li>
+            <li class="dropdown">
+                STUDIES
+                <ul class="dropdown-menu">
+                    <li id="graph-phone">Phone Usage Statistics</li>
+                    <li id="graph-health">Health Impact Data</li>
+                    <li id="graph-career">Career Satisfaction Trends</li>
+                    <li id="graph-emotional">Emotional Well-being Metrics</li>
+                </ul>
+            </li>
+            <li id="contact-link">CONTACTS</li>
+        </ul>
+    </nav>
+
+    <!-- Search Bar -->
+    <div class="search-container">
+        <input type="text" id="search-input" placeholder="Search problems, insights, actions..." />
+        <div id="search-results"></div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Pattern ∞ Vault</h1>
+        <p class="tagline">Understand Patterns. Rebuild Control.</p>
+    </section>
+
+    <!-- Story Flashcards Section -->
+    <section class="flashcards-section">
+        <div class="flashcards-container">
+            <div class="flashcard">
+                <div class="flashcard-inner">
+                    <div class="flashcard-front">
+                        <h3>Modern Problems Are Engineered</h3>
+                        <p class="tap-hint">Click to reveal</p>
+                    </div>
+                    <div class="flashcard-back">
+                        <p>Every notification, every scroll mechanism, every reward pattern is designed. Your brain doesn't stand a chance against systems optimized for engagement. But awareness is the first step toward regaining autonomy.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flashcard">
+                <div class="flashcard-inner">
+                    <div class="flashcard-front">
+                        <h3>Awareness Creates Control</h3>
+                        <p class="tap-hint">Click to reveal</p>
+                    </div>
+                    <div class="flashcard-back">
+                        <p>The moment you recognize a pattern, you gain the power to interrupt it. What once felt automatic becomes a choice. What felt inevitable becomes negotiable. Consciousness is the gateway to change.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flashcard">
+                <div class="flashcard-inner">
+                    <div class="flashcard-front">
+                        <h3>Behavior Loops Can Be Broken</h3>
+                        <p class="tap-hint">Click to reveal</p>
+                    </div>
+                    <div class="flashcard-back">
+                        <p>Your habits exist in loops: cue, routine, reward. By identifying these cycles and replacing the routine, you maintain the structure while changing the outcome. Small substitutions create massive shifts.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="story-section" id="contact-section">
+        <div class="story-content">
+            <h2>Get In Touch</h2>
+            <p style="margin-bottom: 2rem;">Ready to take control? Reach out and start your journey.</p>
+            
+            <div style="display: flex; flex-direction: column; gap: 1.5rem; margin-top: 3rem;">
+                <div style="display: flex; align-items: center; gap: 1rem;">
+                    <span style="color: var(--neon-blue); font-size: 1.5rem;">📧</span>
+                    <span style="font-size: 1.1rem;">contact@humanproblemspace.com</span>
+                </div>
+                <div style="display: flex; align-items: center; gap: 1rem;">
+                    <span style="color: var(--neon-blue); font-size: 1.5rem;">📱</span>
+                    <span style="font-size: 1.1rem;">+1 (555) 123-4567</span>
+                </div>
+                <div style="display: flex; align-items: center; gap: 1rem;">
+                    <span style="color: var(--neon-blue); font-size: 1.5rem;">🌐</span>
+                    <span style="font-size: 1.1rem;">www.humanproblemspace.com</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Glass Morph Panel Overlay (for Problems) -->
+    <div class="panel-overlay" id="panel-overlay">
+        <div class="glass-panel" id="glass-panel">
+            <div class="close-panel" id="close-panel">×</div>
+            <div id="panel-content"></div>
+        </div>
+    </div>
+
+    <!-- Graph Panel Overlay (for Studies) -->
+    <div class="panel-overlay" id="graph-overlay">
+        <div class="glass-panel" id="graph-panel">
+            <div class="close-panel" id="close-graph">×</div>
+            <div id="graph-content"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
